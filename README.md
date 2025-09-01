@@ -1,6 +1,5 @@
-Here you go 👇 — the **complete README.md** in **Markdown** (ready to paste directly):
+git add README.md
 
-````markdown
 # 🛍️ Retail People Counter
 
 A **real-time people counting system** for retail stores, gyms, events, and more — powered by **YOLOv8 + OpenCV**.  
